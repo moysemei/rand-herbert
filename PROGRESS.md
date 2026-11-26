@@ -23,6 +23,7 @@ Critério para propor 1h30: duas semanas seguidas com o drill entregue em pelo m
 - Semana 2 (02/11–06/11): seg ✓ (019), ter ✓ (020); 021 pendente de qua a sex. Contagem recomeça.
 - Semana 3 (09/11–13/11): seg ✓ (021, reduzido em 09/11 para `Price` + `CharFrequency`; entregou também os extras), qua ✓ (022), sex ✓ (023, entregue à noite). 3/5: contagem recomeça.
 - Semana 4 (16/11–20/11): seg ✓ (024); pausa de 19/11 em diante. Não conta para o critério.
+- Semana 5 (24/11–27/11, depois da pausa): 025 pendente; reduzido em 26/11 para `Abs` + `MakeAbs` (a pilha e o `IsBalanced` viraram extra, com `-tags extra`).
 
 ## Histórico
 

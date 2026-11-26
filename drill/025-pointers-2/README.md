@@ -121,20 +121,22 @@ func SquareInPlace(n *int) {
 
 ## O problema
 
-Crie o arquivo **`pointers2.go`** nesta pasta, com **`package pointers2`** e o tipo `Stack` exatamente como está no "O que é".
+> **Versão reduzida (26/11).** Para entregar, bastam o **`Abs`** e o **`MakeAbs`** (uns 10 minutos): só eles são cobrados pelo `go test -v`. A pilha (`Push` e `Pop`) e o `IsBalanced` viraram **extra**: se quiser fazer, rode `go test -v -tags extra`, que testa tudo.
+
+Crie o arquivo **`pointers2.go`** nesta pasta, com **`package pointers2`**. Se for fazer os extras, inclua também o tipo `Stack`, exatamente como está no "O que é".
 
 1. **`func Abs(n int) int`**: devolve o valor absoluto de `n` (o número sem o sinal).
    - `Abs(-7)` → `7`; `Abs(3)` → `3`; `Abs(0)` → `0`
 2. **`func MakeAbs(n *int)`**: troca o valor que está no endereço `n` pelo valor absoluto dele.
    - `x := -7`, `MakeAbs(&x)` → `x` vale `7`
    - `y := 3`, `MakeAbs(&y)` → `y` continua `3`
-3. **`func (s *Stack) Push(r rune)`**: põe `r` no topo.
-4. **`func (s *Stack) Pop() (rune, bool)`**: tira o topo e devolve ele com `true`. Com a pilha vazia, devolve `0, false`.
+3. **Extra: `func (s *Stack) Push(r rune)`**: põe `r` no topo.
+4. **Extra: `func (s *Stack) Pop() (rune, bool)`**: tira o topo e devolve ele com `true`. Com a pilha vazia, devolve `0, false`.
    - A sequência da tabela "O estado da pilha".
 
-O `Abs` e o `Push` são as vitórias rápidas. O `MakeAbs` e o `Pop` são as partes de pensar. No `MakeAbs`: **já tenho uma função que faz parte disso?** No `Pop`: o que eu preciso perguntar antes de ler o topo, e como a pilha fica sem ele depois?
+O `Abs` é a vitória rápida, e o `MakeAbs` é a parte de pensar da versão reduzida. No `MakeAbs`: **já tenho uma função que faz parte disso?** Nos extras, no `Pop`: o que eu preciso perguntar antes de ler o topo, e como a pilha fica sem ele depois?
 
-**Extra (se sobrar tempo):** **`func IsBalanced(s string) bool`**: os `()`, `[]` e `{}` de `s` estão bem fechados? Use a sua `Stack`. Outros caracteres são ignorados.
+**Extra: `func IsBalanced(s string) bool`**: os `()`, `[]` e `{}` de `s` estão bem fechados? Use a sua `Stack`. Outros caracteres são ignorados.
 - `IsBalanced("([]{})")` → `true`
 - `IsBalanced("a(b)c")` → `true`
 - `IsBalanced("([)]")` → `false` (o `)` fecha antes do `]`)
@@ -142,15 +144,15 @@ O `Abs` e o `Push` são as vitórias rápidas. O `MakeAbs` e o `Pop` são as par
 - `IsBalanced("())")` → `false` (fechou sem ter aberto)
 - `IsBalanced("")` → `true`
 
-O `go test -v` cobra só os quatro primeiros. Para testar o extra: `go test -v -tags extra`.
+O `go test -v` cobra só o `Abs` e o `MakeAbs`. Para testar os extras: `go test -v -tags extra`.
 
 ## Checklist
 
-- [ ] Comentário do pacote, do tipo e de cada função.
+- [ ] Comentário do pacote e de cada função.
 - [ ] Se travar: `// Plano:` ou tabela **antes** de abrir uma dica ou pedir ajuda.
 - [ ] No fim do arquivo, as suas **"Dificuldades"**, com as suas palavras ("nenhuma", se for o caso).
-- [ ] Nesta pasta, `go test -v` mostra `PASS` nos quatro testes.
-- [ ] Se fez o extra: `go test -v -tags extra` mostra `PASS` em todos.
+- [ ] Nesta pasta, `go test -v` mostra `PASS` nos dois testes (`Abs` e `MakeAbs`).
+- [ ] Se fez os extras: `go test -v -tags extra` mostra `PASS` em todos.
 - [ ] Se fez o "refazer": `cd redo` e `go test -v` mostra `PASS`.
 - [ ] Na raiz do repo:
 
