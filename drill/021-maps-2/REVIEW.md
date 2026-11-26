@@ -4,20 +4,18 @@
 
 Entregue no mesmo dia em que o drill foi reduzido, e com as quatro funções, extras incluídos. O refazer do `LongestWord` saiu certo de memória. Pelo registro honesto da mentoria, houve ajuda em pontos das quatro funções, então maps ainda não estão automáticos. Mas agora você monta e corrige código com map quando entende a operação, o que no 020 ainda não acontecia.
 
-## Sobre o 020 e a pausa
+## Sobre o 020
 
-Você ficou quatro dias parado porque saiu do 020 se achando burro. Vale olhar os fatos, porque eles não confirmam isso:
+O 020 foi difícil, e parte da dificuldade foi do material, como eu já registrei no review dele. Vale olhar o que o repo mostra: o que trava na primeira vez sai de memória alguns dias depois.
 
-- **Parte da dificuldade do 020 foi do material,** como eu já registrei no review dele.
-- **O repo mostra um padrão que se repete:** o que trava na primeira vez sai de memória alguns dias depois.
-  - `Power`: dica 2 no drill 010, de memória no refazer do 014.
-  - `ReverseNumber`: travou no 011, de memória no 015.
-  - `SumNumbers`: o `Atoi` com `err` sumiu no 018 e voltou inteiro no 019.
-  - `LongestWord`: buscar e melhor-até-agora confundidos no 018; hoje, certo de memória.
+- `Power`: dica 2 no drill 010, de memória no refazer do 014.
+- `ReverseNumber`: travou no 011, de memória no 015.
+- `SumNumbers`: o `Atoi` com `err` sumiu no 018 e voltou inteiro no 019.
+- `LongestWord`: buscar e melhor-até-agora confundidos no 018; hoje, certo de memória.
 
-  Isso não é burrice. É aprendizado com dificuldade, que é o tipo que fixa. A estrutura nova sempre vai doer na primeira vez.
+É aprendizado com dificuldade, que é o tipo que fixa. Estrutura nova sempre dói na primeira vez.
 
-E fica um combinado mais útil do que parar: **quando um drill te deixar assim, me mande "drill menor" aqui no chat.** Eu corto na hora, como fiz com este. Um drill pequeno entregue vale mais do que quatro dias sem nenhum.
+E fica um combinado: **quando um drill pesar demais, me mande "drill menor" no chat.** Eu corto na hora, como fiz com este.
 
 ## Processo
 
