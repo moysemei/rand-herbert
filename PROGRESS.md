@@ -13,7 +13,7 @@ status: pending           # pending | done
 ## Agenda
 
 - **Pausa:** 2026-11-19 a 2026-11-23 (avisada por ele). Sem rotina nesses dias; eles não contam como dias sem entrega. Volta na terça, 2026-11-24, com o 025 ainda pendente.
-- **Prova:** 2026-12-05 (a confirmar). Semana de `maintenance`: 2026-11-30 a 2026-12-04. Volta ao normal em 2026-12-07.
+- **Prova:** 2026-12-05 (a confirmar). A semana de 2026-11-30 a 2026-12-04 virou **pausa completa**, a pedido dele (no lugar da `maintenance`). Volta na segunda, 2026-12-07, com a entrega do 025 reduzido.
 
 ## Dose 45 min: acompanhamento
 
@@ -23,7 +23,8 @@ Critério para propor 1h30: duas semanas seguidas com o drill entregue em pelo m
 - Semana 2 (02/11–06/11): seg ✓ (019), ter ✓ (020); 021 pendente de qua a sex. Contagem recomeça.
 - Semana 3 (09/11–13/11): seg ✓ (021, reduzido em 09/11 para `Price` + `CharFrequency`; entregou também os extras), qua ✓ (022), sex ✓ (023, entregue à noite). 3/5: contagem recomeça.
 - Semana 4 (16/11–20/11): seg ✓ (024); pausa de 19/11 em diante. Não conta para o critério.
-- Semana 5 (24/11–27/11, depois da pausa): 025 pendente; reduzido em 26/11 para `Abs` + `MakeAbs` (a pilha e o `IsBalanced` viraram extra, com `-tags extra`).
+- Semana 5 (24/11–27/11, depois da pausa): 025 pendente; reduzido em 26/11 para `Abs` + `MakeAbs` (a pilha e o `IsBalanced` viraram extra, com `-tags extra`). Nenhuma entrega na semana.
+- Semana 6 (30/11–04/12): pausa (semana da prova). Contagem recomeça em 07/12.
 
 ## Histórico
 
