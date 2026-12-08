@@ -67,7 +67,7 @@ Fraquezas que aparecem nos reviews, para revisitar nas sextas.
 - **Expressar decisões em Go:** "ignorar" não é ação. Cada `if` guarda uma ação: "só faço X quando Y". Nunca `x == true`/`== !true`. (drill 019)
 - **Slice × map:** mesmo colchete, significados diferentes (posição × chave). Confundiu operações e sintaxe no 020. (drill 020)
 - **Tipo de saída das ferramentas:** `ToLower` → `string`, `Fields` → `[]string`. Consultar assinatura (`go doc`, `K` no nvim). (drill 020)
-- **Refazer pendente:** `Fits` (023) no 025; `ReverseInPlace` (017) depois. Certos de memória: `WordCount` (022), `Unique` (023), `IsAnagram` (024). (drills 017, 020, 021 e 023)
+- **Refazer pendente:** `FindByOwner` (024) no 026; `Fits` (023) e `ReverseInPlace` (017) depois. Certos de memória: `WordCount` (022), `Unique` (023), `IsAnagram` (024). (drills 017, 020, 021 e 023)
 - **`&` sobe um nível, `*` desce; devolver × escrever no endereço.** Tentou `&n * 2` e `return` no `Double`. O 025 saiu com código externo, então segue sem consolidar: reforço no 026, e pilha junto. (drills 024, 025)
 - **`if c { return true }; return false` → `return c`,** com cada caso numa variável `bool` com nome. (drill 023)
 - **"Dificuldades" com as palavras dele,** mesmo quando cola a avaliação do ChatGPT junto (só ChatGPT no 021 e no 023). (drills 021 e 023)
