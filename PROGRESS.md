@@ -6,7 +6,7 @@ O tutor atualiza este arquivo. O campo `mode` você pode trocar à mão.
 mode: normal              # normal | maintenance (semana de prova: só revisão de ~10 min)
 dose: 45min               # desde 2026-10-26; 1h30 quando eu confirmar (ver CLAUDE.md)
 phase: 1 - Fundamentos
-current_drill: 025-pointers-2
+current_drill: 026-pointers-3
 status: pending           # pending | done
 ```
 
@@ -25,6 +25,7 @@ Critério para propor 1h30: duas semanas seguidas com o drill entregue em pelo m
 - Semana 4 (16/11–20/11): seg ✓ (024); pausa de 19/11 em diante. Não conta para o critério.
 - Semana 5 (24/11–27/11, depois da pausa): 025 pendente; reduzido em 26/11 para `Abs` + `MakeAbs` (a pilha e o `IsBalanced` viraram extra, com `-tags extra`). Nenhuma entrega na semana.
 - Semana 6 (30/11–04/12): pausa (semana da prova). Contagem recomeça em 07/12.
+- Semana 7 (07/12–11/12): seg ✓ (025, entregue às 22h56).
 
 ## Histórico
 
@@ -54,7 +55,8 @@ Critério para propor 1h30: duas semanas seguidas com o drill entregue em pelo m
 | 022-structs | Structs: tipo, literal com nomes, campo com ponto, slice de structs, cópia na passagem (+ refazer: `WordCount`) | 2026-11-10 | 2026-11-11 | Quatro certas, sem plano. `TotalPages` e `CountByAuthor` "saíram naturais" (contar por chave reconhecido sem nomear). `MarkRead` mudando a própria cópia. Travou só no `NewBook` (literal com os parâmetros; o README só mostrou valores fixos). Comentários em tudo, com verbo certo. Variável do loop nomeada pelo campo (`p`, `a`). Refazer do `WordCount` certo. Pediu (com o ChatGPT) o `// Plano:` opcional: aceito. |
 | 023-methods | Métodos: receiver por valor × por ponteiro, não misturar, candidatos no `Fits` (+ refazer: `Unique`) | 2026-11-12 | 2026-11-13 | `Area`, `Deposit` e `Withdraw` sozinho, receiver certo e explicado com as palavras dele. `Fits`: em pé sozinho; a rotação (situação → condições) com ajuda. Precisou de explicação extra sobre para que servem métodos (o README não dizia). `if c { return true }; return false`. "Dificuldades" só com a avaliação do ChatGPT. Refazer do `Unique` certo. |
 | 024-pointers | Ponteiros: `&`, `*` nos dois sentidos, `nil`, endereço de item do slice × cópia do `range` (+ refazer: `IsAnagram`) | 2026-11-16 | 2026-11-16 | Quatro certas. `AddBonus` e `FindByOwner` (as partes de pensar) idênticas à referência: índice, `&accounts[i]`, `nil` depois do loop. Travou no `Double` (`&n * 2` e `return`): `&` × `*` e devolver × escrever ainda soltos ("tá distante"). "Dificuldades" com as palavras dele. Sem comentários. Refazer do `IsAnagram` certo, com ajudante. |
-| 025-pointers-2 | Reforço de ponteiros: devolver × escrever (`Abs`/`MakeAbs`), pilha com receiver `*` e vírgula ok (+ extra `IsBalanced`; refazer: `Fits`) | 2026-11-17 | — | — |
+| 025-pointers-2 | Reforço de ponteiros: devolver × escrever (`Abs`/`MakeAbs`), pilha com receiver `*` e vírgula ok (+ extra `IsBalanced`; refazer: `Fits`) | 2026-11-17 | 2026-12-07 | Reduzido em 26/11. Entregue com o código pronto do ChatGPT, como ele mesmo registrou no arquivo (inclusive os extras); pediu que não fosse lido como domínio. Ponteiros e pilha **não consolidados**: o 026 refaz o 025 pelas mãos dele. |
+| 026-pointers-3 | O 025 pelas mãos dele: `Negate`/`NegateInPlace` (devolver × escrever), `IntStack` com `Push`, `Peek` e `Pop` (+ refazer: `FindByOwner`) | 2026-12-08 | — | — |
 
 ## Pontos de atenção
 
@@ -66,7 +68,7 @@ Fraquezas que aparecem nos reviews, para revisitar nas sextas.
 - **Slice × map:** mesmo colchete, significados diferentes (posição × chave). Confundiu operações e sintaxe no 020. (drill 020)
 - **Tipo de saída das ferramentas:** `ToLower` → `string`, `Fields` → `[]string`. Consultar assinatura (`go doc`, `K` no nvim). (drill 020)
 - **Refazer pendente:** `Fits` (023) no 025; `ReverseInPlace` (017) depois. Certos de memória: `WordCount` (022), `Unique` (023), `IsAnagram` (024). (drills 017, 020, 021 e 023)
-- **`&` sobe um nível, `*` desce; devolver × escrever no endereço.** Tentou `&n * 2` e `return` no `Double`. Reforço no 025. (drill 024)
+- **`&` sobe um nível, `*` desce; devolver × escrever no endereço.** Tentou `&n * 2` e `return` no `Double`. O 025 saiu com código externo, então segue sem consolidar: reforço no 026, e pilha junto. (drills 024, 025)
 - **`if c { return true }; return false` → `return c`,** com cada caso numa variável `bool` com nome. (drill 023)
 - **"Dificuldades" com as palavras dele,** mesmo quando cola a avaliação do ChatGPT junto (só ChatGPT no 021 e no 023). (drills 021 e 023)
 - **`ok` (bool) × `err` (error):** `!ok` × `err != nil`. Comparou `ok` com `nil` no 021. (drill 021)
