@@ -25,7 +25,8 @@ Critério para propor 1h30: duas semanas seguidas com o drill entregue em pelo m
 - Semana 4 (16/11–20/11): seg ✓ (024); pausa de 19/11 em diante. Não conta para o critério.
 - Semana 5 (24/11–27/11, depois da pausa): 025 pendente; reduzido em 26/11 para `Abs` + `MakeAbs` (a pilha e o `IsBalanced` viraram extra, com `-tags extra`). Nenhuma entrega na semana.
 - Semana 6 (30/11–04/12): pausa (semana da prova). Contagem recomeça em 07/12.
-- Semana 7 (07/12–11/12): seg ✓ (025, entregue às 22h56).
+- Semana 7 (07/12–11/12): seg ✓ (025, entregue às 22h56). 026 sem entrega no resto da semana.
+- Semana 8 (14/12–18/12): 026 reduzido em 14/12 para `Negate` + `NegateInPlace` (a pilha virou extra, com `-tags extra`).
 
 ## Histórico
 

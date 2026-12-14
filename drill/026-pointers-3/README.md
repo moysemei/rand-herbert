@@ -121,25 +121,28 @@ Nenhuma linha escreve `score =`, e ele muda mesmo assim: quem muda é quem tem o
 
 ## O problema
 
-Crie o arquivo **`pointers3.go`** nesta pasta, com **`package pointers3`** e o tipo `IntStack` exatamente como está no "O que é".
+> **Versão reduzida (14/12).** Para entregar, bastam o **`Negate`** e o **`NegateInPlace`** (uns 10 minutos): só eles são cobrados pelo `go test -v`. A pilha (`Push`, `Peek` e `Pop`) virou **extra**: se quiser fazer, rode `go test -v -tags extra`, que testa tudo.
+
+Crie o arquivo **`pointers3.go`** nesta pasta, com **`package pointers3`**. Se for fazer os extras, inclua também o tipo `IntStack`, exatamente como está no "O que é".
 
 1. **`func Negate(n int) int`**: devolve `n` com o sinal trocado.
    - `Negate(5)` → `-5`; `Negate(-3)` → `3`; `Negate(0)` → `0`
 2. **`func NegateInPlace(n *int)`**: troca o sinal do valor que está no endereço `n`.
    - `x := 5`, `NegateInPlace(&x)` → `x` vale `-5`
-3. **`func (s *IntStack) Push(n int)`**: põe `n` no topo.
-4. **`func (s *IntStack) Peek() (int, bool)`**: devolve o topo com `true`, **sem tirar**. Com a pilha vazia, `0, false`.
-5. **`func (s *IntStack) Pop() (int, bool)`**: devolve o topo com `true` **e tira**. Com a pilha vazia, `0, false`.
+3. **Extra: `func (s *IntStack) Push(n int)`**: põe `n` no topo.
+4. **Extra: `func (s *IntStack) Peek() (int, bool)`**: devolve o topo com `true`, **sem tirar**. Com a pilha vazia, `0, false`.
+5. **Extra: `func (s *IntStack) Pop() (int, bool)`**: devolve o topo com `true` **e tira**. Com a pilha vazia, `0, false`.
    - As sequências da tabela "O estado da pilha".
 
-O `Negate` e o `Push` são as vitórias rápidas. O `NegateInPlace`, o `Peek` e o `Pop` são as partes de pensar. Em dois deles vale a pergunta do método: **já tenho uma função (ou um método) que faz parte disso?**
+O `Negate` é a vitória rápida, e o `NegateInPlace` é a parte de pensar da versão reduzida: **já tenho uma função que faz parte disso?** Nos extras, a mesma pergunta vale para o `Pop`.
 
 ## Checklist
 
-- [ ] Comentário do pacote, do tipo e de cada função.
+- [ ] Comentário do pacote e de cada função.
 - [ ] Se travar: `// Plano:` ou tabela **antes** de abrir uma dica ou pedir ajuda.
 - [ ] No fim do arquivo, as suas **"Dificuldades"**, com as suas palavras ("nenhuma", se for o caso).
-- [ ] Nesta pasta, `go test -v` mostra `PASS` nos cinco testes.
+- [ ] Nesta pasta, `go test -v` mostra `PASS` nos dois testes (`Negate` e `NegateInPlace`).
+- [ ] Se fez os extras: `go test -v -tags extra` mostra `PASS` em todos.
 - [ ] Se fez o "refazer": `cd redo` e `go test -v` mostra `PASS`.
 - [ ] Na raiz do repo:
 
